@@ -5,10 +5,10 @@ The Mobalytics clone will be focused on creating a movable team composition buil
 
 Features I want to include:
 
-Guides (Full CRUD)
-Team Composition Builder (Full CRUD but also not completely sure how to approach)
-Champions (just read and search)
-Items (just read and search)
-Augments (just read and search)
+* Guides (Full CRUD)
+* Team Composition Builder (Full CRUD but also not completely sure how to approach)
+* Champions (just read and search)
+* Items (just read and search)
+* Augments (just read and search)
 
 I want to use a flask backend, with a react frontend, but I am open to the possibilities of doing different things if they synergize better with other packages that I would end up using.
